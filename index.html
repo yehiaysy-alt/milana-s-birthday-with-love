@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#18243e">
+    <title>EVERBLOOM — A Bouquet That Never Fades</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sky-glow"></div>
+    <div class="moon"></div>
+    <div class="stars" id="stars"></div>
+    <div class="fireflies" id="fireflies"></div>
+    <div class="petals" id="petals"></div>
+
+    <div class="language-switcher">
+        <button class="language-button active" data-lang="en">EN</button>
+        <span class="language-divider">|</span>
+        <button class="language-button" data-lang="ru">RU</button>
+    </div>
+
+    <main>
+        <!-- WELCOME -->
+        <section class="welcome-screen" id="welcomeScreen">
+            <div class="welcome-content">
+                <div class="welcome-symbol">✧</div>
+                <p class="eyebrow" data-translate="welcomeEyebrow">A LITTLE WORLD MADE OF MAGIC</p>
+                <h1 class="main-title">EVER<span>BLOOM</span></h1>
+                <p class="tagline" data-translate="tagline">A Bouquet That Never Fades</p>
+
+                <div class="title-divider"><span></span> ✦ <span></span></div>
+
+                <p class="welcome-message" data-translate="welcomeMessage">
+                    Somewhere between dreams and starlight,
+                    a little garden is waiting for you.
+                </p>
+
+                <button class="enter-button" id="enterGarden">
+                    <span data-translate="enterButton">ENTER THE GARDEN</span>
+                    <span class="button-sparkle">✧</span>
+                </button>
+
+                <p class="welcome-footer" data-translate="welcomeFooter">Made with a little bit of magic</p>
+            </div>
+        </section>
+
+        <!-- GARDEN -->
+        <section class="garden-screen hidden" id="gardenScreen">
+            <div class="garden-content">
+
+                <header class="garden-header">
+                    <p class="eyebrow" data-translate="gardenEyebrow">A PLACE JUST FOR YOU</p>
+                    <h2 data-translate="gardenTitle">Welcome to the Garden</h2>
+                    <p class="garden-subtitle" data-translate="gardenSubtitle">
+                        Every flower here has its own little story.
+                    </p>
+                </header>
+
+                <!-- BOUQUET -->
+                <div class="bouquet-area">
+                    <div class="bouquet-glow"></div>
+                    <div class="bouquet-sparkles">✧ <span>✦</span> ✧ <span>·</span> ✦</div>
+
+                    <div class="bouquet">
+                        <img class="flower flower-pink flower-pink-left"
+                             src="assets/flowers/pink_flower.svg" alt="Pink flower">
+
+                        <img class="flower flower-blue flower-blue-left"
+                             src="assets/flowers/blue_flower.svg" alt="Blue flower">
+
+                        <img class="flower flower-pink flower-pink-center"
+                             src="assets/flowers/pink_flower.svg" alt="Pink flower">
+
+                        <img class="flower flower-blue flower-blue-right"
+                             src="assets/flowers/blue_flower.svg" alt="Blue flower">
+
+                        <img class="flower flower-pink flower-pink-right"
+                             src="assets/flowers/pink_flower.svg" alt="Pink flower">
+
+                        <div class="bouquet-stems"></div>
+                        <div class="bouquet-ribbon"><span>✧</span></div>
+                    </div>
+                </div>
+
+                <div class="garden-note">
+                    <span class="note-star">✦</span>
+                    <p data-translate="gardenNote">Some things are too beautiful to fade.</p>
+                    <span class="note-star">✦</span>
+                </div>
+
+                <div class="garden-footer">
+                    <span>✧</span>
+                    <p data-translate="gardenFooter">A little garden, filled with endless wishes.</p>
+                    <span>✧</span>
+                </div>
+
+                <!-- ENCHANTED LETTER -->
+                <section class="letter-section">
+                    <p class="letter-intro" data-translate="letterIntro">
+                        THERE IS SOMETHING FOR YOU...
+                    </p>
+
+                    <div class="envelope-container">
+                        <div class="envelope" id="envelope">
+                            <div class="envelope-back"></div>
+
+                            <div class="letter-paper">
+                                <div class="letter-decoration">✧</div>
+
+                                <p class="letter-small" data-translate="letterHeading">
+                                    A LITTLE BIRTHDAY LETTER
+                                </p>
+
+                                <h3 data-translate="letterTitle">Happy Birthday!</h3>
+
+                                <div class="letter-divider">✦ ✧ ✦</div>
+
+                                <p class="letter-message" data-translate="letterMessage">
+                                    May your days be filled with happiness,
+                                    your dreams with endless possibilities,
+                                    and your world with beautiful little moments.
+
+                                    Keep shining, keep smiling,
+                                    and never stop being yourself.
+
+                                    You deserve a world as beautiful
+                                    as the flowers in this garden.
+                                </p>
+
+                                <p class="letter-signature" data-translate="letterSignature">
+                                    With warm wishes ✧
+                                </p>
+                            </div>
+
+                            <div class="envelope-front"></div>
+                            <div class="envelope-flap"></div>
+                            <div class="envelope-seal">✦</div>
+                        </div>
+                    </div>
+
+                    <button class="open-letter-button" id="openLetterButton">
+                        <span data-translate="openLetter">OPEN YOUR LETTER</span>
+                        <span>✧</span>
+                    </button>
+                </section>
+
+                <!-- MEMORY GALLERY -->
+                <section class="gallery-section">
+                    <div class="gallery-heading">
+                        <p class="eyebrow" data-translate="galleryEyebrow">
+                            LITTLE MOMENTS, FOREVER
+                        </p>
+
+                        <h2 data-translate="galleryTitle">A Garden of Memories</h2>
+
+                        <p class="gallery-description" data-translate="galleryDescription">
+                            Every picture holds a little piece of a beautiful story.
+                        </p>
+                    </div>
+
+                    <div class="gallery-decoration">✧ · ✦ · ✧</div>
+
+                    <div class="memory-gallery" id="memoryGallery">
+                        <div class="empty-gallery" id="emptyGallery">
+                            <div class="empty-gallery-icon">❀</div>
+                            <p data-translate="emptyGallery">
+                                Your beautiful memories will bloom here.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-upload">
+                        <label class="upload-button" for="photoInput">
+                            <span>＋</span>
+                            <span data-translate="uploadButton">ADD YOUR MEMORIES</span>
+                        </label>
+
+                        <input
+                            type="file"
+                            id="photoInput"
+                            accept="image/*"
+                            multiple
+                            hidden
+                        >
+
+                        <p class="upload-hint" data-translate="uploadHint">
+                            Choose pictures from your device.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- FOOTER -->
+                <footer class="final-footer">
+                    <p data-translate="finalFooter">May your world always bloom. ✧</p>
+                    <span>EVERBLOOM</span>
+                </footer>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
