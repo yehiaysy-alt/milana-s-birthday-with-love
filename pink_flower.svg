@@ -1,0 +1,4057 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="800"
+         height="900"
+         viewBox="0 0 800 900">
+
+    <defs>
+
+        <radialGradient id="magicGlow">
+            <stop offset="0%" stop-color="#f7cce0" stop-opacity="0.55"/>
+            <stop offset="55%" stop-color="#eea9cc" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#eea9cc" stop-opacity="0"/>
+        </radialGradient>
+
+        <radialGradient id="goldCenter">
+            <stop offset="0%" stop-color="#fffde8"/>
+            <stop offset="35%" stop-color="#fff0a9"/>
+            <stop offset="75%" stop-color="#e9c66e"/>
+            <stop offset="100%" stop-color="#b9823e"/>
+        </radialGradient>
+
+        <linearGradient id="stemGradient" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#315c55"/>
+            <stop offset="50%" stop-color="#9ac9a1"/>
+            <stop offset="100%" stop-color="#315c55"/>
+        </linearGradient>
+
+        <filter id="flowerShadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="9"/>
+        </filter>
+
+    </defs>
+
+    <!-- Magical aura -->
+    <circle
+        cx="400"
+        cy="330"
+        r="280"
+        fill="url(#magicGlow)"
+    />
+
+    <!-- Stem -->
+    <path
+        d="M 400 350 C 390 510 425 670 400 850"
+        fill="none"
+        stroke="url(#stemGradient)"
+        stroke-width="19"
+        stroke-linecap="round"
+    />
+
+    <!-- Leaves -->
+    
+    <g transform="translate(400 590) rotate(-12)">
+
+        <path
+            d="
+                M 0 0
+                C -75 -95, -145 -70, -155 0
+                C -95 65, -35 45, 0 0
+                Z
+            "
+            fill="#6fba91"
+            stroke="#d9f5df"
+            stroke-opacity="0.5"
+            stroke-width="3"
+        />
+
+        <path
+            d="M 0 0 Q -75 -10 -145 0"
+            fill="none"
+            stroke="#e6ffe8"
+            stroke-opacity="0.65"
+            stroke-width="3"
+        />
+
+    </g>
+    
+    
+    <g transform="translate(405 710) rotate(175)">
+
+        <path
+            d="
+                M 0 0
+                C -75 -95, -145 -70, -155 0
+                C -95 65, -35 45, 0 0
+                Z
+            "
+            fill="#80c9a0"
+            stroke="#d9f5df"
+            stroke-opacity="0.5"
+            stroke-width="3"
+        />
+
+        <path
+            d="M 0 0 Q -75 -10 -145 0"
+            fill="none"
+            stroke="#e6ffe8"
+            stroke-opacity="0.65"
+            stroke-width="3"
+        />
+
+    </g>
+    
+
+    <!-- Soft flower shadow -->
+    <ellipse
+        cx="400"
+        cy="330"
+        rx="180"
+        ry="140"
+        fill="#eea9cc"
+        opacity="0.2"
+        filter="url(#flowerShadow)"
+    />
+
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(2.3209823892791555)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -62.24590628316997 -41.23126270893738,
+                  -58.78780037854941 -135.2385416853146,
+                  0 -164.92505083574952
+
+                C 58.78780037854941 -135.2385416853146,
+                  62.24590628316997 -41.23126270893738,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.374317713861661 -90.70877795966224
+                  0 -140.18629321038708
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(22.492889544319773)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -62.09363672731502 -41.13040039629841,
+                  -58.643990242464184 -134.90771329985878,
+                  0 -164.52160158519365
+
+                C 58.643990242464184 -134.90771329985878,
+                  62.09363672731502 -41.13040039629841,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.348939454552504 -90.48688087185651
+                  0 -139.8433613474146
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(37.27456012352978)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -60.70025028582386 -40.207430744883325,
+                  -57.328014158833646 -131.8803728432173,
+                  0 -160.8297229795333
+
+                C 57.328014158833646 -131.8803728432173,
+                  60.70025028582386 -40.207430744883325,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.116708380970643 -88.45634763874332
+                  0 -136.7052645326033
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(61.4879565208292)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -56.46749694350756 -37.403683872836204,
+                  -53.33041377997936 -122.68408310290275,
+                  0 -149.61473549134482
+
+                C 53.33041377997936 -122.68408310290275,
+                  56.46749694350756 -37.403683872836204,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.411249490584593 -82.28810452023966
+                  0 -127.17252516764309
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(77.82879721819282)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -61.680261005863564 -40.85658314490962,
+                  -58.25357983887114 -134.00959271530354,
+                  0 -163.42633257963848
+
+                C 58.25357983887114 -134.00959271530354,
+                  61.680261005863564 -40.85658314490962,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.28004350097726 -89.88448291880117
+                  0 -138.91238269269272
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(97.15975744683318)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -57.40916661998073 -38.02743942776501,
+                  -54.219768474426246 -124.73000132306923,
+                  0 -152.10975771106004
+
+                C 54.219768474426246 -124.73000132306923,
+                  57.40916661998073 -38.02743942776501,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.568194436663454 -83.66036674108302
+                  0 -129.29329405440103
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(119.15813881119286)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -56.69821126593988 -37.55650746248154,
+                  -53.548310640054325 -123.18534447693945,
+                  0 -150.22602984992616
+
+                C 53.548310640054325 -123.18534447693945,
+                  56.69821126593988 -37.55650746248154,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.449701877656645 -82.6243164174594
+                  0 -127.69212537243723
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(138.54352350356913)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -60.78034766429074 -40.26048670070541,
+                  -57.40366168294125 -132.05439637831373,
+                  0 -161.04194680282163
+
+                C 57.40366168294125 -132.05439637831373,
+                  60.78034766429074 -40.26048670070541,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.130057944048456 -88.5730707415519
+                  0 -136.88565478239838
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(158.30303587780486)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -58.94071292580091 -39.041925228628806,
+                  -55.66622887436752 -128.05751474990248,
+                  0 -156.16770091451522
+
+                C 55.66622887436752 -128.05751474990248,
+                  58.94071292580091 -39.041925228628806,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.823452154300151 -85.89223550298338
+                  0 -132.74254577733794
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(176.22593517320882)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -57.80242162893806 -38.28792885677521,
+                  -54.59117598288594 -125.58440665022268,
+                  0 -153.15171542710084
+
+                C 54.59117598288594 -125.58440665022268,
+                  57.80242162893806 -38.28792885677521,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.633736938156343 -84.23344348490546
+                  0 -130.17895811303572
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(202.69391472228335)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -61.641713989413866 -40.831049864782685,
+                  -58.217174323335314 -133.9258435564872,
+                  0 -163.32419945913074
+
+                C 58.217174323335314 -133.9258435564872,
+                  61.641713989413866 -40.831049864782685,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.273618998235644 -89.82830970252192
+                  0 -138.8255695402611
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(218.4793395227347)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -56.2143549452859 -37.236004344099634,
+                  -53.09133522610334 -122.13409424864679,
+                  0 -148.94401737639853
+
+                C 53.09133522610334 -122.13409424864679,
+                  56.2143549452859 -37.236004344099634,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.369059157547648 -81.9192095570192
+                  0 -126.60241476993875
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(242.32968344435062)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -56.73269854622915 -37.57935160113469,
+                  -53.580881960327524 -123.26027325172177,
+                  0 -150.31740640453876
+
+                C 53.580881960327524 -123.26027325172177,
+                  56.73269854622915 -37.57935160113469,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.455449757704857 -82.67457352249632
+                  0 -127.76979544385794
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(257.2187513729865)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -57.248946526910885 -37.92131073363755,
+                  -54.068449497638056 -124.38189920633114,
+                  0 -151.6852429345502
+
+                C 54.068449497638056 -124.38189920633114,
+                  57.248946526910885 -37.92131073363755,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.54149108781848 -83.4268836140026
+                  0 -128.93245649436767
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(278.5233142013626)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -55.92880270005611 -37.0468564893534,
+                  -52.821646994497435 -121.51368928507915,
+                  0 -148.1874259574136
+
+                C 52.821646994497435 -121.51368928507915,
+                  55.92880270005611 -37.0468564893534,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.321467116676018 -81.5030842765775
+                  0 -125.95931206380156
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(304.83925510088164)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -59.31351834199338 -39.28886898721784,
+                  -56.018322878549306 -128.8674902780745,
+                  0 -157.15547594887136
+
+                C 56.018322878549306 -128.8674902780745,
+                  59.31351834199338 -39.28886898721784,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.88558639033223 -86.43551177187925
+                  0 -133.58215455654064
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(323.96839802627716)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -57.51914618607284 -38.10028914034739,
+                  -54.32363806462435 -124.96894838033944,
+                  0 -152.40115656138957
+
+                C 54.32363806462435 -124.96894838033944,
+                  57.51914618607284 -38.10028914034739,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.586524364345472 -83.82063610876428
+                  0 -129.54098307718112
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(343.86881463310556)
+        translate(0 -85)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -60.895513272182534 -40.33677161191577,
+                  -57.51242920150572 -132.30461088708373,
+                  0 -161.3470864476631
+
+                C 57.51242920150572 -132.30461088708373,
+                  60.895513272182534 -40.33677161191577,
+                  0 0
+
+                Z
+            "
+            fill="#dc86b7"
+            fill-opacity="0.75"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -10.14925221203042 -88.74089754621471
+                  0 -137.14502348051363
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(12.667769934856839)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -50.709404573495775 -32.78625295700158,
+                  -47.892215430523784 -107.53890969896517,
+                  0 -131.14501182800632
+
+                C 47.892215430523784 -107.53890969896517,
+                  50.709404573495775 -32.78625295700158,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.451567428915961 -72.12975650540348
+                  0 -111.47326005380536
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(38.01874176815688)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -56.352190908306234 -36.434606190715236,
+                  -53.22151363562256 -119.50550830554597,
+                  0 -145.73842476286094
+
+                C 53.22151363562256 -119.50550830554597,
+                  56.352190908306234 -36.434606190715236,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.39203181805104 -80.15613361957352
+                  0 -123.8776610484318
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(63.00854502446388)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -55.83144328756494 -36.09791591868423,
+                  -52.72969643825577 -118.40116421328426,
+                  0 -144.39166367473692
+
+                C 52.72969643825577 -118.40116421328426,
+                  55.83144328756494 -36.09791591868423,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.30524054792749 -79.41541502110532
+                  0 -122.73291412352637
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(82.9854081045207)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -53.463938237690805 -34.567201446782846,
+                  -50.493719446707985 -113.38042074544772,
+                  0 -138.26880578713138
+
+                C 50.493719446707985 -113.38042074544772,
+                  53.463938237690805 -34.567201446782846,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.910656372948468 -76.04784318292226
+                  0 -117.52848491906167
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(112.042726348872)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -54.67167256029224 -35.348064155361364,
+                  -51.63435741805378 -115.94165042958527,
+                  0 -141.39225662144545
+
+                C 51.63435741805378 -115.94165042958527,
+                  54.67167256029224 -35.348064155361364,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.111945426715373 -77.765741141795
+                  0 -120.18341812822864
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(136.30288074075324)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -52.51551478754151 -33.953996629875974,
+                  -49.59798618823365 -111.36910894599319,
+                  0 -135.8159865195039
+
+                C 49.59798618823365 -111.36910894599319,
+                  52.51551478754151 -33.953996629875974,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.752585797923585 -74.69879258572715
+                  0 -115.44358854157831
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(157.9958973662387)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -55.143844653154304 -35.65334783609114,
+                  -52.080297727979065 -116.94298090237895,
+                  0 -142.61339134436457
+
+                C 52.080297727979065 -116.94298090237895,
+                  55.143844653154304 -35.65334783609114,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.190640775525717 -78.43736523940052
+                  0 -121.22138264270988
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(177.21025161473153)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -53.76250043309382 -34.760237348983075,
+                  -50.775694853477496 -114.01357850466448,
+                  0 -139.0409493959323
+
+                C 50.775694853477496 -114.01357850466448,
+                  53.76250043309382 -34.760237348983075,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.96041673884897 -76.47252216776278
+                  0 -118.18480698654245
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(203.4649808911655)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -49.81115700728547 -32.20548944436561,
+                  -47.04387050688072 -105.6340053775192,
+                  0 -128.82195777746244
+
+                C 47.04387050688072 -105.6340053775192,
+                  49.81115700728547 -32.20548944436561,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.301859501214246 -70.85207677760435
+                  0 -109.49866411084308
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(230.06537111452346)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -54.66428164098194 -35.34328554373832,
+                  -51.62737710537183 -115.92597658346168,
+                  0 -141.37314217495327
+
+                C 51.62737710537183 -115.92597658346168,
+                  54.66428164098194 -35.34328554373832,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.110713606830322 -77.75522819622431
+                  0 -120.16717084871028
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(257.8547647626409)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -51.339310987768144 -33.19352003519492,
+                  -48.487127044003245 -108.87474571543933,
+                  0 -132.7740801407797
+
+                C 48.487127044003245 -108.87474571543933,
+                  51.339310987768144 -33.19352003519492,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.55655183129469 -73.02574407742884
+                  0 -112.85796811966273
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(272.2253254170807)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -51.756470096885415 -33.463234976434535,
+                  -48.88111064705844 -109.75941072270527,
+                  0 -133.85293990573814
+
+                C 48.88111064705844 -109.75941072270527,
+                  51.756470096885415 -33.463234976434535,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.626078349480903 -73.61911694815598
+                  0 -113.77499891987742
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(297.92660067899374)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -54.15471856235159 -35.013826656692835,
+                  -51.14612308666539 -114.84535143395249,
+                  0 -140.05530662677134
+
+                C 51.14612308666539 -114.84535143395249,
+                  54.15471856235159 -35.013826656692835,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.025786427058598 -77.03041864472425
+                  0 -119.04701063275563
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(327.55727600741216)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -54.6446479247837 -35.33059133067911,
+                  -51.6088341511846 -115.88433956462748,
+                  0 -141.32236532271645
+
+                C 51.6088341511846 -115.88433956462748,
+                  54.6446479247837 -35.33059133067911,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -9.107441320797284 -77.72730092749406
+                  0 -120.12401052430899
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(345.79102144465935)
+        translate(0 -55)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -50.787436083732636 -32.83670436448231,
+                  -47.965911856858604 -107.70439031550197,
+                  0 -131.34681745792923
+
+                C 47.965911856858604 -107.70439031550197,
+                  50.787436083732636 -32.83670436448231,
+                  0 0
+
+                Z
+            "
+            fill="#eea9cc"
+            fill-opacity="0.83"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -8.464572680622107 -72.24074960186108
+                  0 -111.64479483923985
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(30.889232488762815)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -44.16037945551923 -28.111352662656916,
+                  -41.70702504132371 -92.20523673351468,
+                  0 -112.44541065062766
+
+                C 41.70702504132371 -92.20523673351468,
+                  44.16037945551923 -28.111352662656916,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -7.360063242586538 -61.84497585784522
+                  0 -95.57859905303351
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(60.35891646881518)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -41.98758919074012 -26.72821071169799,
+                  -39.65494534681011 -87.6685311343694,
+                  0 -106.91284284679196
+
+                C 39.65494534681011 -87.6685311343694,
+                  41.98758919074012 -26.72821071169799,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.9979315317900195 -58.80206356573558
+                  0 -90.87591641977316
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(85.83376112627877)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -40.882457683551706 -26.02471264577944,
+                  -38.6112100344655 -85.36105747815657,
+                  0 -104.09885058311777
+
+                C 38.6112100344655 -85.36105747815657,
+                  40.882457683551706 -26.02471264577944,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.813742947258618 -57.254367820714776
+                  0 -88.4840229956501
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(112.61665841619977)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -40.711709470541265 -25.916018760182517,
+                  -38.449947833288974 -85.00454153339865,
+                  0 -103.66407504073007
+
+                C 38.449947833288974 -85.00454153339865,
+                  40.711709470541265 -25.916018760182517,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.785284911756877 -57.01524127240154
+                  0 -88.11446378462055
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(143.21759710458826)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -41.523294423220705 -26.432652699966887,
+                  -39.216444733041776 -86.69910085589139,
+                  0 -105.73061079986755
+
+                C 39.216444733041776 -86.69910085589139,
+                  41.523294423220705 -26.432652699966887,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.920549070536784 -58.15183593992715
+                  0 -89.87101917988741
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(175.97817249868405)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -40.93051121528605 -26.055302278249226,
+                  -38.65659392554794 -85.46139147265745,
+                  0 -104.2212091129969
+
+                C 38.65659392554794 -85.46139147265745,
+                  40.93051121528605 -26.055302278249226,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.821751869214342 -57.3216650121483
+                  0 -88.58802774604736
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(209.90625859837454)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -45.29655843309109 -28.834614743287155,
+                  -42.78008296458603 -94.57753635798186,
+                  0 -115.33845897314862
+
+                C 42.78008296458603 -94.57753635798186,
+                  45.29655843309109 -28.834614743287155,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -7.549426405515182 -63.43615243523175
+                  0 -98.03769012717632
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(237.84982083442267)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -45.49189600554584 -28.95896157760441,
+                  -42.96456844968218 -94.98539397454246,
+                  0 -115.83584631041764
+
+                C 42.96456844968218 -94.98539397454246,
+                  45.49189600554584 -28.95896157760441,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -7.581982667590973 -63.709715470729705
+                  0 -98.46046936385498
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(262.42808119223207)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -41.05645102296369 -26.135472294710684,
+                  -38.775537077243484 -85.72434912665103,
+                  0 -104.54188917884274
+
+                C 38.775537077243484 -85.72434912665103,
+                  41.05645102296369 -26.135472294710684,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.842741837160615 -57.49803904836351
+                  0 -88.86060580201632
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(294.97132936060905)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -42.17351543042108 -26.84656653556897,
+                  -39.83054235095324 -88.05673823666622,
+                  0 -107.38626614227589
+
+                C 39.83054235095324 -88.05673823666622,
+                  42.17351543042108 -26.84656653556897,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -7.028919238403512 -59.06244637825174
+                  0 -91.2783262209345
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(328.90620593467986)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -44.601171312666025 -28.391949330979525,
+                  -42.12332846196235 -93.12559380561284,
+                  0 -113.5677973239181
+
+                C 42.12332846196235 -93.12559380561284,
+                  44.601171312666025 -28.391949330979525,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -7.433528552111003 -62.46228852815496
+                  0 -96.53262772533039
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(356.00361896912995)
+        translate(0 -27)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -41.273614009707444 -26.27371262192025,
+                  -38.980635453612585 -86.17777739989842,
+                  0 -105.094850487681
+
+                C 38.980635453612585 -86.17777739989842,
+                  41.273614009707444 -26.27371262192025,
+                  0 0
+
+                Z
+            "
+            fill="#f7cce0"
+            fill-opacity="0.92"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.878935668284574 -57.80216776822456
+                  0 -89.33062291452885
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(43.09733043233452)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -36.00964739320009 -22.374415412441575,
+                  -34.0091114269112 -73.38808255280836,
+                  0 -89.4976616497663
+
+                C 34.0091114269112 -73.38808255280836,
+                  36.00964739320009 -22.374415412441575,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -6.0016078988666814 -49.22371390737147
+                  0 -76.07301240230136
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(83.5218583840338)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -34.009811135285055 -21.131827094292614,
+                  -32.12037718332478 -69.31239286927978,
+                  0 -84.52730837717046
+
+                C 32.12037718332478 -69.31239286927978,
+                  34.009811135285055 -21.131827094292614,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.668301855880842 -46.490019607443756
+                  0 -71.84821212059488
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(121.29898828692711)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -33.788027953173035 -20.994023216518336,
+                  -31.910915289107866 -68.86039615018014,
+                  0 -83.97609286607334
+
+                C 31.910915289107866 -68.86039615018014,
+                  33.788027953173035 -20.994023216518336,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.631337992195506 -46.186851076340346
+                  0 -71.37967893616234
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(163.97494098003565)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -34.97288151432428 -21.730226087116694,
+                  -33.02994365241737 -71.27514156574276,
+                  0 -86.92090434846678
+
+                C 33.02994365241737 -71.27514156574276,
+                  34.97288151432428 -21.730226087116694,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.828813585720713 -47.806497391656734
+                  0 -73.88276869619676
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(197.68479059089714)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -35.567962127143836 -22.09997646788908,
+                  -33.5919642311914 -72.48792281467617,
+                  0 -88.39990587155631
+
+                C 33.5919642311914 -72.48792281467617,
+                  35.567962127143836 -22.09997646788908,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.927993687857306 -48.61994822935598
+                  0 -75.13991999082286
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(234.35398069474684)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -35.50012424566787 -22.05782573743983,
+                  -33.527895120908546 -72.34966841880264,
+                  0 -88.23130294975932
+
+                C 33.527895120908546 -72.34966841880264,
+                  35.50012424566787 -22.05782573743983,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.916687374277978 -48.52721662236763
+                  0 -74.99660750729542
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(283.07453679574996)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -33.27245162632379 -20.673672428636856,
+                  -31.423982091528025 -67.80964556592889,
+                  0 -82.69468971454742
+
+                C 31.423982091528025 -67.80964556592889,
+                  33.27245162632379 -20.673672428636856,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.5454086043872985 -45.48207934300109
+                  0 -70.2904862573653
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(314.26487833102414)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -33.68746702711156 -20.93154018497429,
+                  -31.815941081160915 -68.65545180671566,
+                  0 -83.72616073989715
+
+                C 31.815941081160915 -68.65545180671566,
+                  33.68746702711156 -20.93154018497429,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.614577837851926 -46.049388406943436
+                  0 -71.16723662891258
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <g transform="
+        translate(400 330)
+        rotate(357.48325615971845)
+        translate(0 -8)
+    ">
+
+        <path
+            d="
+                M 0 0
+
+                C -32.7592024405395 -20.35476759828843,
+                  -30.93924674939841 -66.76363772238605,
+                  0 -81.41907039315372
+
+                C 30.93924674939841 -66.76363772238605,
+                  32.7592024405395 -20.35476759828843,
+                  0 0
+
+                Z
+            "
+            fill="#fff0f6"
+            fill-opacity="0.98"
+            stroke="#ffffff"
+            stroke-opacity="0.35"
+            stroke-width="2"
+        />
+
+        <path
+            d="
+                M 0 -12
+                Q -5.459867073423249 -44.78048871623455
+                  0 -69.20620983418065
+            "
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity="0.25"
+            stroke-width="3"
+            stroke-linecap="round"
+        />
+
+    </g>
+    
+
+    <circle
+        cx="400"
+        cy="330"
+        r="61"
+        fill="url(#goldCenter)"
+        stroke="#fff3c5"
+        stroke-width="4"
+    />
+    
+
+        <circle
+            cx="425.70"
+            cy="311.60"
+            r="2.38"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="441.22"
+            cy="319.72"
+            r="2.84"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="424.06"
+            cy="330.65"
+            r="3.77"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="411.20"
+            cy="341.18"
+            r="3.60"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="444.39"
+            cy="344.61"
+            r="3.86"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="382.44"
+            cy="350.91"
+            r="2.30"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="392.28"
+            cy="343.83"
+            r="3.87"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="425.44"
+            cy="311.28"
+            r="2.27"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="403.23"
+            cy="306.18"
+            r="3.31"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="377.95"
+            cy="369.27"
+            r="3.78"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="394.66"
+            cy="280.92"
+            r="2.45"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="443.75"
+            cy="325.93"
+            r="2.76"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="363.24"
+            cy="302.87"
+            r="1.53"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="393.84"
+            cy="378.64"
+            r="2.30"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="376.30"
+            cy="326.17"
+            r="2.24"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="399.63"
+            cy="300.72"
+            r="3.10"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="373.44"
+            cy="334.79"
+            r="3.28"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="450.23"
+            cy="321.85"
+            r="3.16"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="379.53"
+            cy="301.74"
+            r="3.14"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="427.97"
+            cy="302.19"
+            r="3.79"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="350.55"
+            cy="316.00"
+            r="1.60"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="421.81"
+            cy="365.98"
+            r="3.86"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="372.80"
+            cy="289.04"
+            r="2.02"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="431.74"
+            cy="321.36"
+            r="2.53"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="380.23"
+            cy="329.23"
+            r="3.84"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="434.23"
+            cy="344.36"
+            r="2.92"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="367.29"
+            cy="349.90"
+            r="3.60"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="390.24"
+            cy="334.64"
+            r="3.33"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="438.82"
+            cy="337.06"
+            r="3.16"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="413.40"
+            cy="367.47"
+            r="1.60"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="357.60"
+            cy="299.18"
+            r="3.34"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="395.45"
+            cy="373.48"
+            r="3.36"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="408.73"
+            cy="323.30"
+            r="2.22"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="375.40"
+            cy="305.08"
+            r="3.88"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="398.06"
+            cy="319.98"
+            r="2.44"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="410.11"
+            cy="282.67"
+            r="2.52"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="371.70"
+            cy="331.48"
+            r="2.95"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="387.42"
+            cy="310.54"
+            r="2.19"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="451.01"
+            cy="338.39"
+            r="2.20"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="387.69"
+            cy="319.48"
+            r="3.22"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="400.10"
+            cy="344.24"
+            r="2.75"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="396.38"
+            cy="298.70"
+            r="2.11"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="395.10"
+            cy="301.17"
+            r="2.75"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="419.30"
+            cy="344.93"
+            r="2.50"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="415.75"
+            cy="357.47"
+            r="2.62"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="367.78"
+            cy="298.02"
+            r="2.12"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="390.78"
+            cy="311.23"
+            r="3.53"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="424.75"
+            cy="319.49"
+            r="1.77"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="402.20"
+            cy="310.49"
+            r="2.61"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="441.08"
+            cy="363.28"
+            r="3.13"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="371.80"
+            cy="323.16"
+            r="2.26"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="372.68"
+            cy="352.14"
+            r="2.76"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="409.77"
+            cy="365.40"
+            r="2.30"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="360.44"
+            cy="337.06"
+            r="3.59"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="363.15"
+            cy="292.32"
+            r="2.87"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="384.68"
+            cy="370.55"
+            r="1.53"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="390.93"
+            cy="307.72"
+            r="2.84"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="381.90"
+            cy="295.18"
+            r="2.46"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="418.35"
+            cy="377.98"
+            r="2.12"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="388.71"
+            cy="336.97"
+            r="2.80"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="416.62"
+            cy="353.47"
+            r="1.86"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="421.07"
+            cy="338.17"
+            r="3.34"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="411.50"
+            cy="348.28"
+            r="2.66"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="416.65"
+            cy="360.06"
+            r="3.16"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="363.05"
+            cy="299.71"
+            r="1.74"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="368.92"
+            cy="289.63"
+            r="3.73"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="445.15"
+            cy="323.27"
+            r="1.92"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="407.12"
+            cy="382.21"
+            r="3.02"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="387.91"
+            cy="319.86"
+            r="2.22"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="387.21"
+            cy="339.02"
+            r="3.36"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="385.31"
+            cy="320.46"
+            r="1.55"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="408.28"
+            cy="319.69"
+            r="1.79"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="424.72"
+            cy="312.47"
+            r="3.16"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="399.54"
+            cy="362.15"
+            r="2.21"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="392.18"
+            cy="315.89"
+            r="2.41"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="369.36"
+            cy="358.10"
+            r="3.18"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="381.95"
+            cy="372.11"
+            r="2.71"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="415.83"
+            cy="301.54"
+            r="3.41"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="440.09"
+            cy="330.61"
+            r="3.30"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="424.43"
+            cy="318.30"
+            r="2.66"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="418.32"
+            cy="369.96"
+            r="2.73"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="367.39"
+            cy="306.45"
+            r="2.88"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="368.95"
+            cy="294.66"
+            r="3.55"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="407.05"
+            cy="353.97"
+            r="3.88"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="431.30"
+            cy="344.25"
+            r="3.55"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="396.17"
+            cy="345.36"
+            r="2.22"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="392.24"
+            cy="350.31"
+            r="3.36"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="357.06"
+            cy="342.04"
+            r="2.12"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="402.48"
+            cy="340.16"
+            r="3.62"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="385.53"
+            cy="320.55"
+            r="3.77"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="375.82"
+            cy="367.66"
+            r="3.12"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="418.07"
+            cy="288.10"
+            r="2.50"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="367.10"
+            cy="346.07"
+            r="3.38"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="418.15"
+            cy="353.36"
+            r="3.12"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="412.18"
+            cy="328.69"
+            r="3.72"
+            fill="#fffdf0"
+            opacity="0.9"
+        />
+        
+
+        <circle
+            cx="633.35"
+            cy="343.83"
+            r="2.86"
+            fill="#fff5c9"
+            opacity="0.80"
+        />
+        
+
+        <circle
+            cx="607.44"
+            cy="413.83"
+            r="4.66"
+            fill="#fff5c9"
+            opacity="0.45"
+        />
+        
+
+        <circle
+            cx="284.10"
+            cy="468.03"
+            r="2.27"
+            fill="#fff5c9"
+            opacity="0.70"
+        />
+        
+
+        <circle
+            cx="139.63"
+            cy="440.61"
+            r="4.75"
+            fill="#fff5c9"
+            opacity="0.69"
+        />
+        
+
+        <circle
+            cx="471.06"
+            cy="140.93"
+            r="3.71"
+            fill="#fff5c9"
+            opacity="0.46"
+        />
+        
+
+        <circle
+            cx="598.11"
+            cy="402.28"
+            r="4.29"
+            fill="#fff5c9"
+            opacity="0.64"
+        />
+        
+
+        <circle
+            cx="653.63"
+            cy="442.36"
+            r="3.95"
+            fill="#fff5c9"
+            opacity="0.42"
+        />
+        
+
+        <circle
+            cx="527.63"
+            cy="186.97"
+            r="3.29"
+            fill="#fff5c9"
+            opacity="0.50"
+        />
+        
+
+        <circle
+            cx="421.70"
+            cy="622.44"
+            r="2.82"
+            fill="#fff5c9"
+            opacity="0.46"
+        />
+        
+
+        <circle
+            cx="283.19"
+            cy="42.92"
+            r="4.44"
+            fill="#fff5c9"
+            opacity="0.63"
+        />
+        
+
+        <circle
+            cx="525.03"
+            cy="558.98"
+            r="2.46"
+            fill="#fff5c9"
+            opacity="0.66"
+        />
+        
+
+        <circle
+            cx="158.19"
+            cy="469.96"
+            r="2.30"
+            fill="#fff5c9"
+            opacity="0.46"
+        />
+        
+
+        <circle
+            cx="170.61"
+            cy="251.85"
+            r="4.85"
+            fill="#fff5c9"
+            opacity="0.82"
+        />
+        
+
+        <circle
+            cx="531.64"
+            cy="151.58"
+            r="3.70"
+            fill="#fff5c9"
+            opacity="0.81"
+        />
+        
+
+        <circle
+            cx="533.86"
+            cy="177.02"
+            r="4.44"
+            fill="#fff5c9"
+            opacity="0.43"
+        />
+        
+
+        <circle
+            cx="251.78"
+            cy="498.15"
+            r="4.17"
+            fill="#fff5c9"
+            opacity="0.43"
+        />
+        
+
+        <circle
+            cx="525.82"
+            cy="542.27"
+            r="2.09"
+            fill="#fff5c9"
+            opacity="0.56"
+        />
+        
+
+        <circle
+            cx="537.64"
+            cy="537.07"
+            r="3.20"
+            fill="#fff5c9"
+            opacity="0.68"
+        />
+        
+
+        <circle
+            cx="172.78"
+            cy="232.18"
+            r="2.86"
+            fill="#fff5c9"
+            opacity="0.40"
+        />
+        
+
+        <circle
+            cx="396.76"
+            cy="100.02"
+            r="2.63"
+            fill="#fff5c9"
+            opacity="0.72"
+        />
+        
+
+        <circle
+            cx="585.23"
+            cy="494.39"
+            r="3.82"
+            fill="#fff5c9"
+            opacity="0.44"
+        />
+        
+
+        <circle
+            cx="496.81"
+            cy="493.91"
+            r="3.13"
+            fill="#fff5c9"
+            opacity="0.69"
+        />
+        
+
+        <circle
+            cx="346.26"
+            cy="65.76"
+            r="2.23"
+            fill="#fff5c9"
+            opacity="0.83"
+        />
+        
+
+        <circle
+            cx="254.93"
+            cy="104.60"
+            r="3.12"
+            fill="#fff5c9"
+            opacity="0.56"
+        />
+        
+
+        <circle
+            cx="287.66"
+            cy="539.44"
+            r="3.14"
+            fill="#fff5c9"
+            opacity="0.59"
+        />
+        
+
+        <circle
+            cx="546.22"
+            cy="135.52"
+            r="2.84"
+            fill="#fff5c9"
+            opacity="0.77"
+        />
+        
+
+        <circle
+            cx="523.36"
+            cy="182.23"
+            r="2.20"
+            fill="#fff5c9"
+            opacity="0.80"
+        />
+        
+
+        <circle
+            cx="622.66"
+            cy="179.96"
+            r="3.54"
+            fill="#fff5c9"
+            opacity="0.55"
+        />
+        
+
+        <circle
+            cx="263.59"
+            cy="194.32"
+            r="2.32"
+            fill="#fff5c9"
+            opacity="0.77"
+        />
+        
+
+        <circle
+            cx="169.32"
+            cy="409.44"
+            r="4.44"
+            fill="#fff5c9"
+            opacity="0.80"
+        />
+        
+
+        <circle
+            cx="594.99"
+            cy="344.58"
+            r="4.05"
+            fill="#fff5c9"
+            opacity="0.54"
+        />
+        
+
+        <circle
+            cx="612.87"
+            cy="332.54"
+            r="2.11"
+            fill="#fff5c9"
+            opacity="0.90"
+        />
+        
+
+        <circle
+            cx="410.91"
+            cy="85.57"
+            r="3.38"
+            fill="#fff5c9"
+            opacity="0.59"
+        />
+        
+
+        <circle
+            cx="587.86"
+            cy="404.29"
+            r="2.69"
+            fill="#fff5c9"
+            opacity="0.62"
+        />
+        
+
+        <circle
+            cx="468.73"
+            cy="61.44"
+            r="4.91"
+            fill="#fff5c9"
+            opacity="0.77"
+        />
+        
+
+        <circle
+            cx="217.35"
+            cy="82.53"
+            r="4.94"
+            fill="#fff5c9"
+            opacity="0.88"
+        />
+        
+
+        <circle
+            cx="258.36"
+            cy="199.33"
+            r="3.81"
+            fill="#fff5c9"
+            opacity="0.51"
+        />
+        
+
+        <circle
+            cx="315.14"
+            cy="625.34"
+            r="4.58"
+            fill="#fff5c9"
+            opacity="0.86"
+        />
+        
+
+        <circle
+            cx="362.36"
+            cy="557.87"
+            r="3.22"
+            fill="#fff5c9"
+            opacity="0.90"
+        />
+        
+
+        <circle
+            cx="621.54"
+            cy="179.61"
+            r="4.77"
+            fill="#fff5c9"
+            opacity="0.89"
+        />
+        
+
+        <circle
+            cx="191.44"
+            cy="450.24"
+            r="2.06"
+            fill="#fff5c9"
+            opacity="0.60"
+        />
+        
+
+        <circle
+            cx="586.68"
+            cy="392.75"
+            r="4.48"
+            fill="#fff5c9"
+            opacity="0.70"
+        />
+        
+
+        <circle
+            cx="218.48"
+            cy="415.68"
+            r="4.30"
+            fill="#fff5c9"
+            opacity="0.71"
+        />
+        
+
+        <circle
+            cx="206.22"
+            cy="249.28"
+            r="3.95"
+            fill="#fff5c9"
+            opacity="0.74"
+        />
+        
+
+        <circle
+            cx="95.61"
+            cy="356.34"
+            r="4.90"
+            fill="#fff5c9"
+            opacity="0.83"
+        />
+        
+
+        <circle
+            cx="238.30"
+            cy="223.84"
+            r="4.47"
+            fill="#fff5c9"
+            opacity="0.54"
+        />
+        
+
+        <circle
+            cx="166.17"
+            cy="493.44"
+            r="2.23"
+            fill="#fff5c9"
+            opacity="0.75"
+        />
+        
+
+        <circle
+            cx="209.57"
+            cy="420.50"
+            r="3.37"
+            fill="#fff5c9"
+            opacity="0.83"
+        />
+        
+
+        <circle
+            cx="400.12"
+            cy="604.96"
+            r="4.91"
+            fill="#fff5c9"
+            opacity="0.82"
+        />
+        
+
+        <circle
+            cx="617.71"
+            cy="416.84"
+            r="4.81"
+            fill="#fff5c9"
+            opacity="0.85"
+        />
+        
+
+        <circle
+            cx="305.14"
+            cy="117.24"
+            r="4.02"
+            fill="#fff5c9"
+            opacity="0.58"
+        />
+        
+
+        <circle
+            cx="695.41"
+            cy="292.53"
+            r="2.95"
+            fill="#fff5c9"
+            opacity="0.60"
+        />
+        
+
+        <circle
+            cx="345.69"
+            cy="631.51"
+            r="2.73"
+            fill="#fff5c9"
+            opacity="0.59"
+        />
+        
+
+        <circle
+            cx="327.72"
+            cy="498.86"
+            r="4.92"
+            fill="#fff5c9"
+            opacity="0.58"
+        />
+        
+
+        <circle
+            cx="657.49"
+            cy="335.82"
+            r="2.79"
+            fill="#fff5c9"
+            opacity="0.83"
+        />
+        
+
+        <circle
+            cx="583.12"
+            cy="314.77"
+            r="3.74"
+            fill="#fff5c9"
+            opacity="0.85"
+        />
+        
+
+        <circle
+            cx="552.76"
+            cy="180.96"
+            r="4.99"
+            fill="#fff5c9"
+            opacity="0.68"
+        />
+        
+
+        <circle
+            cx="662.52"
+            cy="304.34"
+            r="2.11"
+            fill="#fff5c9"
+            opacity="0.89"
+        />
+        
+
+        <circle
+            cx="611.14"
+            cy="261.14"
+            r="2.27"
+            fill="#fff5c9"
+            opacity="0.42"
+        />
+        
+
+        <circle
+            cx="156.46"
+            cy="180.43"
+            r="3.60"
+            fill="#fff5c9"
+            opacity="0.80"
+        />
+        
+
+        <circle
+            cx="246.36"
+            cy="185.58"
+            r="2.11"
+            fill="#fff5c9"
+            opacity="0.77"
+        />
+        
+
+        <circle
+            cx="323.26"
+            cy="555.66"
+            r="2.68"
+            fill="#fff5c9"
+            opacity="0.68"
+        />
+        
+
+        <circle
+            cx="300.48"
+            cy="144.22"
+            r="4.53"
+            fill="#fff5c9"
+            opacity="0.41"
+        />
+        
+
+        <circle
+            cx="668.90"
+            cy="409.57"
+            r="3.83"
+            fill="#fff5c9"
+            opacity="0.85"
+        />
+        
+
+        <circle
+            cx="655.72"
+            cy="312.06"
+            r="3.99"
+            fill="#fff5c9"
+            opacity="0.60"
+        />
+        
+
+        <path
+            d="
+                M 670.5729221797479 266.5894259085295
+                Q 672.5729221797479 273.3149980708856 679.298494342104 275.3149980708856
+                Q 672.5729221797479 277.3149980708856 670.5729221797479 284.04057023324174
+                Q 668.5729221797479 277.3149980708856 661.8473500173918 275.3149980708856
+                Q 668.5729221797479 273.3149980708856 670.5729221797479 266.5894259085295
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 573.5639814270088 535.438661472962
+                Q 575.5639814270088 543.1705289422972 583.295848896344 545.1705289422972
+                Q 575.5639814270088 547.1705289422972 573.5639814270088 554.9023964116324
+                Q 571.5639814270088 547.1705289422972 563.8321139576736 545.1705289422972
+                Q 571.5639814270088 543.1705289422972 573.5639814270088 535.438661472962
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 506.3023879151647 344.94775699255774
+                Q 508.3023879151647 352.9369168589819 516.2915477815889 354.9369168589819
+                Q 508.3023879151647 356.9369168589819 506.3023879151647 364.926076725406
+                Q 504.3023879151647 356.9369168589819 496.31322804874054 354.9369168589819
+                Q 504.3023879151647 352.9369168589819 506.3023879151647 344.94775699255774
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 484.40957957778323 304.0557223719609
+                Q 486.40957957778323 308.3353458474068 490.68920305322916 310.3353458474068
+                Q 486.40957957778323 312.3353458474068 484.40957957778323 316.61496932285274
+                Q 482.40957957778323 312.3353458474068 478.1299561023373 310.3353458474068
+                Q 482.40957957778323 308.3353458474068 484.40957957778323 304.0557223719609
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 621.1708950129074 399.4538492490308
+                Q 623.1708950129074 407.6575995978479 631.3746453617246 409.6575995978479
+                Q 623.1708950129074 411.6575995978479 621.1708950129074 419.861349946665
+                Q 619.1708950129074 411.6575995978479 610.9671446640903 409.6575995978479
+                Q 619.1708950129074 407.6575995978479 621.1708950129074 399.4538492490308
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 478.5226499364399 459.5551861043252
+                Q 480.5226499364399 462.90650465306726 483.873968485182 464.90650465306726
+                Q 480.5226499364399 466.90650465306726 478.5226499364399 470.25782320180934
+                Q 476.5226499364399 466.90650465306726 473.1713313876978 464.90650465306726
+                Q 476.5226499364399 462.90650465306726 478.5226499364399 459.5551861043252
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 205.0053105020795 557.1111079589857
+                Q 207.0053105020795 563.3290313848395 213.22323392793325 565.3290313848395
+                Q 207.0053105020795 567.3290313848395 205.0053105020795 573.5469548106933
+                Q 203.0053105020795 567.3290313848395 196.78738707622577 565.3290313848395
+                Q 203.0053105020795 563.3290313848395 205.0053105020795 557.1111079589857
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 545.4058363408767 464.52000445886557
+                Q 547.4058363408767 471.8549340540086 554.7407659360197 473.8549340540086
+                Q 547.4058363408767 475.8549340540086 545.4058363408767 483.1898636491516
+                Q 543.4058363408767 475.8549340540086 536.0709067457337 473.8549340540086
+                Q 543.4058363408767 471.8549340540086 545.4058363408767 464.52000445886557
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 384.92804467038917 347.9184469276861
+                Q 386.92804467038917 355.7749026665987 394.78450040930176 357.7749026665987
+                Q 386.92804467038917 359.7749026665987 384.92804467038917 367.63135840551126
+                Q 382.92804467038917 359.7749026665987 375.0715889314766 357.7749026665987
+                Q 382.92804467038917 355.7749026665987 384.92804467038917 347.9184469276861
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 419.48178501780285 155.3149892831255
+                Q 421.48178501780285 161.64014306675472 427.80693880143207 163.64014306675472
+                Q 421.48178501780285 165.64014306675472 419.48178501780285 171.96529685038394
+                Q 417.48178501780285 165.64014306675472 411.15663123417363 163.64014306675472
+                Q 417.48178501780285 161.64014306675472 419.48178501780285 155.3149892831255
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 163.7995121769995 552.6231434999726
+                Q 165.7995121769995 560.9582430252112 174.1346117022382 562.9582430252112
+                Q 165.7995121769995 564.9582430252112 163.7995121769995 573.2933425504499
+                Q 161.7995121769995 564.9582430252112 153.46441265176082 562.9582430252112
+                Q 161.7995121769995 560.9582430252112 163.7995121769995 552.6231434999726
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+
+        <path
+            d="
+                M 127.48365352580919 72.08405432845319
+                Q 129.4836535258092 79.61366130549344 137.01326050284945 81.61366130549344
+                Q 129.4836535258092 83.61366130549344 127.48365352580919 91.14326828253368
+                Q 125.48365352580919 83.61366130549344 117.95404654876893 81.61366130549344
+                Q 125.48365352580919 79.61366130549344 127.48365352580919 72.08405432845319
+                Z
+            "
+            fill="#fff8d8"
+            opacity="0.8"
+        />
+        
+</svg>
